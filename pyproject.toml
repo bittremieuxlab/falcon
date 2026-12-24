@@ -64,7 +64,7 @@ audit = [
 ]
 lint = [
     "lxml-stubs>=0.5.1",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "ty>=0.0.108",
 ]
 test = [
